@@ -1,0 +1,515 @@
+{
+  "assets/images/art/art_01.JPG": {
+    "width": 1242,
+    "height": 1855,
+    "bytes": 116089,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_01-480.webp",
+        "width": 480,
+        "height": 717,
+        "bytes": 9768
+      },
+      {
+        "path": "assets/images/optimized/art/art_01-960.webp",
+        "width": 960,
+        "height": 1434,
+        "bytes": 28952
+      }
+    ]
+  },
+  "assets/images/art/art_02.jpg": {
+    "width": 2848,
+    "height": 3780,
+    "bytes": 660254,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_02-480.webp",
+        "width": 480,
+        "height": 637,
+        "bytes": 19360
+      },
+      {
+        "path": "assets/images/optimized/art/art_02-960.webp",
+        "width": 960,
+        "height": 1274,
+        "bytes": 60708
+      }
+    ]
+  },
+  "assets/images/art/art_03.jpg": {
+    "width": 2018,
+    "height": 2705,
+    "bytes": 314505,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_03-480.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 36180
+      },
+      {
+        "path": "assets/images/optimized/art/art_03-960.webp",
+        "width": 960,
+        "height": 1287,
+        "bytes": 97048
+      }
+    ]
+  },
+  "assets/images/art/art_04.jpg": {
+    "width": 2702,
+    "height": 3780,
+    "bytes": 578200,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_04-480.webp",
+        "width": 480,
+        "height": 672,
+        "bytes": 37798
+      },
+      {
+        "path": "assets/images/optimized/art/art_04-960.webp",
+        "width": 960,
+        "height": 1343,
+        "bytes": 115064
+      }
+    ]
+  },
+  "assets/images/art/art_05.jpg": {
+    "width": 2770,
+    "height": 3860,
+    "bytes": 766316,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_05-480.webp",
+        "width": 480,
+        "height": 669,
+        "bytes": 30756
+      },
+      {
+        "path": "assets/images/optimized/art/art_05-960.webp",
+        "width": 960,
+        "height": 1338,
+        "bytes": 113306
+      }
+    ]
+  },
+  "assets/images/art/art_06.jpg": {
+    "width": 3024,
+    "height": 4032,
+    "bytes": 835612,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_06-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 40368
+      },
+      {
+        "path": "assets/images/optimized/art/art_06-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 120078
+      }
+    ]
+  },
+  "assets/images/art/art_07.jpg": {
+    "width": 3024,
+    "height": 4032,
+    "bytes": 839815,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_07-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 51414
+      },
+      {
+        "path": "assets/images/optimized/art/art_07-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 148130
+      }
+    ]
+  },
+  "assets/images/art/art_09.jpg": {
+    "width": 3024,
+    "height": 4032,
+    "bytes": 1000354,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_09-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 52246
+      },
+      {
+        "path": "assets/images/optimized/art/art_09-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 178800
+      }
+    ]
+  },
+  "assets/images/art/art_10.jpg": {
+    "width": 3024,
+    "height": 4032,
+    "bytes": 755172,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_10-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 43516
+      },
+      {
+        "path": "assets/images/optimized/art/art_10-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 124206
+      }
+    ]
+  },
+  "assets/images/art/art_11.jpg": {
+    "width": 3024,
+    "height": 4032,
+    "bytes": 790001,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_11-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 39070
+      },
+      {
+        "path": "assets/images/optimized/art/art_11-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 109080
+      }
+    ]
+  },
+  "assets/images/art/art_12.jpg": {
+    "width": 3024,
+    "height": 4032,
+    "bytes": 843996,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_12-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 43604
+      },
+      {
+        "path": "assets/images/optimized/art/art_12-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 144824
+      }
+    ]
+  },
+  "assets/images/art/art_13.JPG": {
+    "width": 2867,
+    "height": 3568,
+    "bytes": 854141,
+    "variants": [
+      {
+        "path": "assets/images/optimized/art/art_13-480.webp",
+        "width": 480,
+        "height": 597,
+        "bytes": 67262
+      },
+      {
+        "path": "assets/images/optimized/art/art_13-960.webp",
+        "width": 960,
+        "height": 1195,
+        "bytes": 214056
+      }
+    ]
+  },
+  "assets/images/current-projects/fence7.jpg": {
+    "width": 4032,
+    "height": 3024,
+    "bytes": 2969131,
+    "variants": [
+      {
+        "path": "assets/images/optimized/current-projects/fence7-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 53736
+      },
+      {
+        "path": "assets/images/optimized/current-projects/fence7-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 205452
+      }
+    ]
+  },
+  "assets/images/past-experience/betong01.jpg": {
+    "width": 3024,
+    "height": 3315,
+    "bytes": 1334566,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/betong01-480.webp",
+        "width": 480,
+        "height": 526,
+        "bytes": 104754
+      },
+      {
+        "path": "assets/images/optimized/past-experience/betong01-960.webp",
+        "width": 960,
+        "height": 1052,
+        "bytes": 379660
+      }
+    ]
+  },
+  "assets/images/past-experience/betong02.jpg": {
+    "width": 3898,
+    "height": 2266,
+    "bytes": 1681361,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/betong02-480.webp",
+        "width": 480,
+        "height": 279,
+        "bytes": 54492
+      },
+      {
+        "path": "assets/images/optimized/past-experience/betong02-960.webp",
+        "width": 960,
+        "height": 558,
+        "bytes": 230202
+      }
+    ]
+  },
+  "assets/images/past-experience/betong03.jpg": {
+    "width": 3655,
+    "height": 1852,
+    "bytes": 1121574,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/betong03-480.webp",
+        "width": 480,
+        "height": 243,
+        "bytes": 42520
+      },
+      {
+        "path": "assets/images/optimized/past-experience/betong03-960.webp",
+        "width": 960,
+        "height": 486,
+        "bytes": 174398
+      }
+    ]
+  },
+  "assets/images/past-experience/fence1-1.jpg": {
+    "width": 4032,
+    "height": 3024,
+    "bytes": 1861420,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/fence1-1-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 52608
+      },
+      {
+        "path": "assets/images/optimized/past-experience/fence1-1-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 221650
+      }
+    ]
+  },
+  "assets/images/past-experience/fence6.jpg": {
+    "width": 3024,
+    "height": 4032,
+    "bytes": 1956415,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/fence6-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 125976
+      },
+      {
+        "path": "assets/images/optimized/past-experience/fence6-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 485334
+      }
+    ]
+  },
+  "assets/images/past-experience/fence8.jpg": {
+    "width": 3024,
+    "height": 4032,
+    "bytes": 1942281,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/fence8-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 124348
+      },
+      {
+        "path": "assets/images/optimized/past-experience/fence8-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 481018
+      }
+    ]
+  },
+  "assets/images/past-experience/ferdig.jpg": {
+    "width": 1928,
+    "height": 984,
+    "bytes": 165096,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/ferdig-480.webp",
+        "width": 480,
+        "height": 245,
+        "bytes": 18486
+      },
+      {
+        "path": "assets/images/optimized/past-experience/ferdig-960.webp",
+        "width": 960,
+        "height": 490,
+        "bytes": 61750
+      }
+    ]
+  },
+  "assets/images/past-experience/gammeltanlegg2.jpg": {
+    "width": 4032,
+    "height": 3024,
+    "bytes": 860174,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/gammeltanlegg2-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 49314
+      },
+      {
+        "path": "assets/images/optimized/past-experience/gammeltanlegg2-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 138254
+      }
+    ]
+  },
+  "assets/images/past-experience/grave1.jpg": {
+    "width": 1728,
+    "height": 1728,
+    "bytes": 546880,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/grave1-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 108954
+      },
+      {
+        "path": "assets/images/optimized/past-experience/grave1-960.webp",
+        "width": 960,
+        "height": 960,
+        "bytes": 405062
+      }
+    ]
+  },
+  "assets/images/past-experience/NordiskNetlogos.png": {
+    "width": 850,
+    "height": 775,
+    "bytes": 13295,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/NordiskNetlogos-480.webp",
+        "width": 480,
+        "height": 438,
+        "bytes": 8310
+      },
+      {
+        "path": "assets/images/optimized/past-experience/NordiskNetlogos-850.webp",
+        "width": 850,
+        "height": 775,
+        "bytes": 14748
+      }
+    ]
+  },
+  "assets/images/past-experience/ovingpomanometer.jpg": {
+    "width": 4032,
+    "height": 3024,
+    "bytes": 524720,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/ovingpomanometer-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 28208
+      },
+      {
+        "path": "assets/images/optimized/past-experience/ovingpomanometer-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 72608
+      }
+    ]
+  },
+  "assets/images/past-experience/underkonst.JPG": {
+    "width": 1728,
+    "height": 1728,
+    "bytes": 406792,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/underkonst-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 82752
+      },
+      {
+        "path": "assets/images/optimized/past-experience/underkonst-960.webp",
+        "width": 960,
+        "height": 960,
+        "bytes": 303056
+      }
+    ]
+  },
+  "assets/images/past-experience/varmepumpemontering.jpg": {
+    "width": 3469,
+    "height": 3024,
+    "bytes": 336230,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/varmepumpemontering-480.webp",
+        "width": 480,
+        "height": 418,
+        "bytes": 12372
+      },
+      {
+        "path": "assets/images/optimized/past-experience/varmepumpemontering-960.webp",
+        "width": 960,
+        "height": 837,
+        "bytes": 37452
+      }
+    ]
+  },
+  "assets/images/past-experience/WiraliLogo.png": {
+    "width": 500,
+    "height": 500,
+    "bytes": 4595,
+    "variants": [
+      {
+        "path": "assets/images/optimized/past-experience/WiraliLogo-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 4350
+      },
+      {
+        "path": "assets/images/optimized/past-experience/WiraliLogo-500.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 4374
+      }
+    ]
+  }
+}

@@ -1,100 +1,286 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Current Projects — Christian Ågedal</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="main.css">
-  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.11/dist/dotlottie-wc.js" type="module"></script>
-</head>
-<body class="page-current-projects">
-  <main>
-    <header class="site-header">
-      <div class="container header-inner">
-        <div class="site-title">Christian Ågedal</div>
-        <nav class="top-nav" aria-label="Primary navigation">
-          <div class="nav-inner">
-            <a href="index.html">Home</a>
-            <a href="past-experience.html">Past Experience</a>
-            <a href="art.html">Art</a>
-            <a href="contact.html">Contact</a>
-            <a href="about.html">About me</a>
-            <a href="current-projects.html">Current Projects</a>
-          </div>
-        </nav>
-      </div>
-    </header>
-
-    <section class="hero page-hero">
-      <div class="hero-inner">
-        <div class="hero-text"><h1>Current Projects</h1></div>
-      </div>
-    </section>
-
-    <section class="container">
-
-      <!-- First text-only project box (black, no images) -->
-      <div class="projects-grid">
-        <div class="project-card project-box">
-          <h3>Mechanics of Existence – Langsiktig teoretisk skriveprosjekt</h3>
-          <br>
-          <p>Mechanics of Existence er et langsiktig, selvstendig skrive- og forskningsprosjekt som utforsker 
-            systemtenkning på tvers av fysikk, nevrovitenskap og filosofi. Prosjektet fokuserer på å forstå komplekse 
-            fenomener gjennom delte strukturelle prinsipper, med vekt på klarhet, intern konsistens og først-prinsipper-tenkning 
-            fremfor spekulasjon. Gjennom arbeidet har jeg utviklet ferdigheter i langsiktig strategisk tenking, grundig forskning 
-            i komplekse temaer og selvstendig prosjektutvikling, 
-            og demonstrerer evne til å planlegge, gjennomføre og iterere på intellektuelt krevende konsepter.</p>
-
-      <!-- Animated progressbar 2% -->
-          <div class="progress"
-     style="--progress:2%;"
-     role="progressbar"
-     aria-valuemin="0"
-     aria-valuemax="100"
-     aria-valuenow="2">
-          <div class="progress-fill"></div>
-        </div>
-        </div>
-      </div>
-
-      <!-- Feature block: text box beside a large image (image from /assets/current-projects) -->
-      <div class="project-feature">
-        <div class="feature-image">
-          <!-- Garden Fence feature image from /assets/images/current-projects -->
-          <img src="assets/images/current-projects/fence7.jpg" alt="Garden Fence">
-        </div>
-        <div class="feature-content">
-          <div class="project-card">
-            <h3>Bygging av nytt gjerde</h3>
-            <br>
-            <p>Planlegging og bygging av nytt hagegjerde. Prosjektet inkluderte planlegging av layout, 
-              valg av materialer og konstruksjon for å sikre både funksjonalitet og estetikk. Jeg gjennomførte 
-              arbeidet i egen regi på fritid og helger fra juli 2024, og prosjektet krever fortsatt maling og enkelte 
-              forsterkninger for å sikre stabilitet. 
-              Prosjektet ga verdifull erfaring i måling, problemløsning, praktisk bygging og fysisk arbeid. 
-            </p>
-            <p class="project-meta">Status: In progress · Type: Carpentry, Construction</p>
-          </div>
-          <link rel="stylesheet" href="css/styles.css">
-          <!-- Animated progress bar (98% done) -->
-          <div class="progress progress-97"
-     role="progressbar"
-     aria-valuemin="0"
-     aria-valuemax="100"
-     aria-valuenow="97">
-  <div class="progress-fill"></div>
-</div>
-
-        </div>
-      </div>
-
-    </section>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Projects — Christian Ågedal
+  </title>
+  <meta content="Explore Christian Ågedal’s construction projects, Linux home server, IT repairs and independent writing." name="description"/>
+  <meta content="#111310" name="theme-color"/>
+  <meta content="Projects — Christian Ågedal" property="og:title"/>
+  <meta content="Explore Christian Ågedal’s construction projects, Linux home server, IT repairs and independent writing." property="og:description"/>
+  <meta content="website" property="og:type"/>
+  <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="main.css" rel="stylesheet"/>
+  <script defer="" src="scripts.js">
+  </script>
+  <link href="https://41chris41.github.io/portforlio/current-projects.html" rel="canonical"/>
+  <meta content="https://41chris41.github.io/portforlio/current-projects.html" property="og:url"/>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to content
+  </a>
+  <header class="site-header">
+   <div class="container header-inner">
+    <a class="site-title" href="index.html">
+     <span aria-hidden="true" class="brand-mark">
+      CÅ
+     </span>
+     Christian Ågedal
+    </a>
+    <nav aria-label="Main navigation" class="top-nav">
+     <a href="index.html">
+      Home
+     </a>
+     <a href="cv.html">
+      CV
+     </a>
+     <a href="certifications.html">
+      Courses
+     </a>
+     <a href="past-experience.html">
+      Experience
+     </a>
+     <a aria-current="page" href="current-projects.html">
+      Projects
+     </a>
+     <a href="art.html">
+      Art
+     </a>
+     <a href="about.html">
+      About
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main class="container" id="main">
+   <section class="page-heading">
+    <p class="eyebrow">
+     Projects &amp; practice
+    </p>
+    <h1>
+     Ideas, put to work.
+    </h1>
+    <p class="lead">
+     A collection of practical builds, technical experiments, and an independent writing project. Each one is a way to learn by doing.
+    </p>
+   </section>
+   <nav aria-label="Project sections" class="section-nav">
+    <a href="#garden-fence">
+     Garden fence
+    </a>
+    <a href="#concrete">
+     Concrete work
+    </a>
+    <a href="#home-server">
+     Home server
+    </a>
+    <a href="#repairs">
+     IT repairs
+    </a>
+    <a href="#writing">
+     Writing
+    </a>
+   </nav>
+   <article class="project-detail" data-gallery="" id="garden-fence">
+    <div class="project-layout">
+     <div>
+      <span class="status">
+       Completed
+      </span>
+      <h2>
+       Building a garden fence
+      </h2>
+      <p class="entry-label">
+       Personal project · Started July 2024
+      </p>
+      <p>
+       I planned the layout, selected materials, and built a fence around a property in my spare time. The work included repairing the existing concrete foundation, digging post holes, setting posts in concrete, and assembling the fence sections.
+      </p>
+      <h3>
+       The challenge
+      </h3>
+      <p>
+       Keeping the height and spacing consistent while working with the existing foundations. On one side of the garden, I used concrete blocks along approximately 18 metres.
+      </p>
+      <h3>
+       Result &amp; learning
+      </h3>
+      <p>
+       The garden fence is now fully completed. Taking the project from planning through to completion developed my skills in measurement, construction, and practical problem-solving.
+      </p>
+      <ul class="skills">
+       <li>
+        Planning
+       </li>
+       <li>
+        Concrete
+       </li>
+       <li>
+        Carpentry
+       </li>
+      </ul>
+     </div>
+     <div class="project-main-image">
+      <a class="image-link" data-caption="Garden fence project, showing the assembled sections" data-lightbox="" href="assets/images/current-projects/fence7.jpg">
+       <img alt="Garden fence project, showing the assembled sections" decoding="async" fetchpriority="high" height="3024" loading="eager" sizes="(max-width: 760px) 90vw, 560px" src="assets/images/optimized/current-projects/fence7-480.webp" srcset="assets/images/optimized/current-projects/fence7-480.webp 480w, assets/images/optimized/current-projects/fence7-960.webp 960w" width="4032"/>
+      </a>
+     </div>
+    </div>
+    <p class="entry-label">
+     The photos shown here document the construction stages. Photos of the completed fence will be added soon.
+    </p>
+    <div class="gallery">
+     <a class="image-link" data-caption="Excavation for the new fence" data-lightbox="" href="assets/images/past-experience/grave1.jpg">
+      <img alt="Excavation for the new fence" decoding="async" height="1728" loading="lazy" sizes="(max-width: 760px) 45vw, 260px" src="assets/images/optimized/past-experience/grave1-480.webp" srcset="assets/images/optimized/past-experience/grave1-480.webp 480w, assets/images/optimized/past-experience/grave1-960.webp 960w" width="1728"/>
+     </a>
+     <a class="image-link" data-caption="Fence foundations during construction" data-lightbox="" href="assets/images/past-experience/underkonst.JPG">
+      <img alt="Fence foundations during construction" decoding="async" height="1728" loading="lazy" sizes="(max-width: 760px) 45vw, 260px" src="assets/images/optimized/past-experience/underkonst-480.webp" srcset="assets/images/optimized/past-experience/underkonst-480.webp 480w, assets/images/optimized/past-experience/underkonst-960.webp 960w" width="1728"/>
+     </a>
+     <a class="image-link" data-caption="Fence sections under construction" data-lightbox="" href="assets/images/past-experience/fence8.jpg">
+      <img alt="Fence sections under construction" decoding="async" height="4032" loading="lazy" sizes="(max-width: 760px) 45vw, 260px" src="assets/images/optimized/past-experience/fence8-480.webp" srcset="assets/images/optimized/past-experience/fence8-480.webp 480w, assets/images/optimized/past-experience/fence8-960.webp 960w" width="3024"/>
+     </a>
+     <a class="image-link" data-caption="The fence nearing completion in 2025" data-lightbox="" href="assets/images/past-experience/ferdig.jpg">
+      <img alt="The fence nearing completion in 2025" decoding="async" height="984" loading="lazy" sizes="(max-width: 760px) 45vw, 260px" src="assets/images/optimized/past-experience/ferdig-480.webp" srcset="assets/images/optimized/past-experience/ferdig-480.webp 480w, assets/images/optimized/past-experience/ferdig-960.webp 960w" width="1928"/>
+     </a>
+    </div>
+   </article>
+   <article class="project-detail" id="concrete">
+    <div class="project-text">
+     <span class="tag">
+      Practical project · 2024
+     </span>
+     <h2>
+      Concrete foundations
+     </h2>
+     <p>
+      I prepared the ground, built formwork, placed reinforcement, and poured concrete, carrying out most of the work myself with help from friends when needed.
+     </p>
+     <h3>
+      What I learned
+     </h3>
+     <p>
+      Measurement, mixing, pouring, and curing, with close attention to a stable result. A shed was planned for the finished foundation.
+     </p>
+    </div>
+    <div class="gallery" data-gallery="">
+     <a class="image-link" data-caption="Concrete work with formwork and reinforcement" data-lightbox="" href="assets/images/past-experience/betong02.jpg">
+      <img alt="Concrete work with formwork and reinforcement" decoding="async" height="2266" loading="lazy" sizes="(max-width: 760px) 45vw, 260px" src="assets/images/optimized/past-experience/betong02-480.webp" srcset="assets/images/optimized/past-experience/betong02-480.webp 480w, assets/images/optimized/past-experience/betong02-960.webp 960w" width="3898"/>
+     </a>
+     <a class="image-link" data-caption="Result of the concrete work" data-lightbox="" href="assets/images/past-experience/betong03.jpg">
+      <img alt="Result of the concrete work" decoding="async" height="1852" loading="lazy" sizes="(max-width: 760px) 45vw, 260px" src="assets/images/optimized/past-experience/betong03-480.webp" srcset="assets/images/optimized/past-experience/betong03-480.webp 480w, assets/images/optimized/past-experience/betong03-960.webp 960w" width="3655"/>
+     </a>
+     <a class="image-link" data-caption="Foundation prepared for the new fence" data-lightbox="" href="assets/images/past-experience/fence1-1.jpg">
+      <img alt="Foundation prepared for the new fence" decoding="async" height="3024" loading="lazy" sizes="(max-width: 760px) 45vw, 260px" src="assets/images/optimized/past-experience/fence1-1-480.webp" srcset="assets/images/optimized/past-experience/fence1-1-480.webp 480w, assets/images/optimized/past-experience/fence1-1-960.webp 960w" width="4032"/>
+     </a>
+     <a class="image-link" data-caption="Repairs to the existing concrete foundation" data-lightbox="" href="assets/images/past-experience/fence6.jpg">
+      <img alt="Repairs to the existing concrete foundation" decoding="async" height="4032" loading="lazy" sizes="(max-width: 760px) 45vw, 260px" src="assets/images/optimized/past-experience/fence6-480.webp" srcset="assets/images/optimized/past-experience/fence6-480.webp 480w, assets/images/optimized/past-experience/fence6-960.webp 960w" width="3024"/>
+     </a>
+    </div>
+   </article>
+   <article class="project-detail" id="home-server">
+    <div class="project-text">
+     <span class="tag">
+      Independent technical project
+     </span>
+     <h2>
+      A second life for an old computer
+     </h2>
+     <p>
+      I turned an older computer into a server using a lightweight Linux distribution. I configured Apache, MySQL, and an FTP server, adjusted BIOS settings, set up a firewall, and enabled remote administration over SSH.
+     </p>
+     <h3>
+      What I learned
+     </h3>
+     <p>
+      Practical system administration, network configuration, and the relationship between hardware, services, and security settings.
+     </p>
+     <ul class="skills">
+      <li>
+       Linux
+      </li>
+      <li>
+       Apache
+      </li>
+      <li>
+       MySQL
+      </li>
+      <li>
+       SSH
+      </li>
+     </ul>
+    </div>
+   </article>
+   <article class="project-detail" id="repairs">
+    <div class="project-text">
+     <span class="tag">
+      Support for friends &amp; family
+     </span>
+     <h2>
+      Hardware &amp; software repairs
+     </h2>
+     <p>
+      I have diagnosed and repaired computers, routers, and phones, including replacing hard drives, memory, and power supplies, reinstalling operating systems, removing malware, and improving system performance.
+     </p>
+     <h3>
+      What I learned
+     </h3>
+     <p>
+      A methodical approach to troubleshooting, from isolating hardware faults to configuring routers and resolving connection problems.
+     </p>
+    </div>
+   </article>
+   <article class="project-detail" id="writing">
+    <div class="project-text">
+     <span class="status">
+      Ongoing independent writing
+     </span>
+     <h2>
+      Mechanics of Existence
+     </h2>
+     <p>
+      A long-term, independent writing and research project exploring systems thinking across physics, neuroscience, and philosophy. The focus is on shared structural principles, clarity, internal consistency, and reasoning from first principles.
+     </p>
+     <h3>
+      The process
+     </h3>
+     <p>
+      Reading complex material, developing ideas, and revising the structure over time. This is a personal project in progress, through which I practise independent research, long-term planning, and clear writing.
+     </p>
+     <ul class="skills">
+      <li>
+       Systems thinking
+      </li>
+      <li>
+       Research
+      </li>
+      <li>
+       Writing
+      </li>
+     </ul>
+    </div>
+   </article>
   </main>
-
-  <footer class="site-footer"><div class="container">© 2026 Christian Ågedal</div></footer>
-  <script src="scripts.js" defer></script>
-</body>
+  <footer class="site-footer">
+   <div class="container footer-inner">
+    <span>
+     © 2026 Christian Ågedal
+    </span>
+    <a href="mailto:chrisportfo@proton.me">
+     chrisportfo@proton.me
+    </a>
+    <a href="cv.html">
+     View my CV
+     <span aria-hidden="true">
+      ↗
+     </span>
+    </a>
+   </div>
+  </footer>
+ </body>
 </html>

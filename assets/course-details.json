@@ -1,0 +1,43 @@
+{
+  "verified": "2026-12-08",
+  "duration_basis": "Listed Udemy video/curriculum duration; exercises and independent study additional.",
+  "courses": {
+    "networking-fundamentals": {
+      "category": "Networking",
+      "hours": 73,
+      "listed_duration": "73h 4m",
+      "description": "IP addressing and subnetting, network models, routing and switching, VLANs, DNS, DHCP, and basic network security, with practical Cisco configuration exercises.",
+      "url": "https://www.udemy.com/course/complete-networking-fundamentals-course-ccna-start/",
+      "note": "Udemy course completion in networking and CCNA preparation."
+    },
+    "motherboard-repair": {
+      "category": "Electronics & repair",
+      "hours": 9,
+      "listed_duration": "8h 56m",
+      "description": "Basic electronics, laptop power sequences, voltage regulation, schematic reading, BIOS programming, soldering, and diagnosing motherboard faults.",
+      "url": "https://www.udemy.com/course/advance-laptop-motherboard-repair-master-course/"
+    },
+    "business-plan": {
+      "category": "Business planning",
+      "hours": 9,
+      "listed_duration": "8h 50m",
+      "description": "Building a business plan from the executive summary to customer and competitor research, marketing strategy, financial forecasts, and milestones, using practical templates.",
+      "url": "https://www.udemy.com/course/the-complete-business-plan-course/"
+    },
+    "digital-marketing": {
+      "category": "Digital marketing",
+      "hours": 65,
+      "listed_duration": "64h 48m",
+      "description": "Market research, social media campaigns, search optimisation, paid advertising, email marketing, copywriting, and WordPress websites, with an introduction to running a marketing agency.",
+      "url": "https://www.udemy.com/course/digital-marketing-course-social-media-best-instagram-facebook-seo/"
+    },
+    "mba-course": {
+      "category": "Business fundamentals",
+      "hours": 8,
+      "listed_duration": "7h 58m",
+      "description": "An overview of starting and growing a business, including presentations, fundraising, financial statements, cash flow, company valuation, and professional networking.",
+      "url": "https://www.udemy.com/course/an-entire-mba-in-1-courseaward-winning-business-school-prof/",
+      "note": "Udemy short course in business fundamentals."
+    }
+  }
+}

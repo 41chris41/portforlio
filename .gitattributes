@@ -1,0 +1,7 @@
+# Preserve documents and images exactly across Windows and GitHub checkouts.
+*.pdf binary
+*.webp binary
+*.jpg binary
+*.JPG binary
+*.jpeg binary
+*.png binary

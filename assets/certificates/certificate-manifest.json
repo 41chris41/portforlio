@@ -1,0 +1,141 @@
+{
+  "business-plan": {
+    "title": "The Complete Business Plan Course (Includes 50 Templates)",
+    "instructor": "Chris Haroun",
+    "completionDate": "2023-11-04",
+    "durationHours": 9,
+    "issuer": "Udemy",
+    "credentialType": "Certificate of completion",
+    "pdf": "assets/certificates/business-plan.pdf",
+    "pdfBytes": 235969,
+    "variants": [
+      {
+        "path": "assets/certificates/business-plan-640.webp",
+        "width": 640,
+        "height": 476,
+        "bytes": 20458
+      },
+      {
+        "path": "assets/certificates/business-plan-1280.webp",
+        "width": 1280,
+        "height": 952,
+        "bytes": 42244
+      }
+    ]
+  },
+  "networking-fundamentals": {
+    "title": "The Complete Networking Fundamentals Course. Your CCNA start",
+    "instructor": "David Bombal",
+    "completionDate": "2026-12-08",
+    "durationHours": 73,
+    "issuer": "Udemy",
+    "credentialType": "Certificate of completion",
+    "pdf": "assets/certificates/networking-fundamentals.pdf",
+    "pdfBytes": 16662,
+    "variants": [
+      {
+        "path": "assets/certificates/networking-fundamentals-640.webp",
+        "width": 640,
+        "height": 476,
+        "bytes": 19712
+      },
+      {
+        "path": "assets/certificates/networking-fundamentals-1280.webp",
+        "width": 1280,
+        "height": 952,
+        "bytes": 40970
+      }
+    ]
+  },
+  "digital-marketing": {
+    "title": "VIP Digital Marketing Master : 31 Courses in 1",
+    "instructor": "Pouya Eti",
+    "completionDate": "2023-10-18",
+    "durationHours": 65,
+    "issuer": "Udemy",
+    "credentialType": "Certificate of completion",
+    "pdf": "assets/certificates/digital-marketing.pdf",
+    "pdfBytes": 216558,
+    "variants": [
+      {
+        "path": "assets/certificates/digital-marketing-640.webp",
+        "width": 640,
+        "height": 476,
+        "bytes": 18170
+      },
+      {
+        "path": "assets/certificates/digital-marketing-1280.webp",
+        "width": 1280,
+        "height": 952,
+        "bytes": 38110
+      }
+    ]
+  },
+  "mba-course": {
+    "title": "An Entire MBA in 1 Course:Award Winning Business School Prof",
+    "instructor": "Chris Haroun",
+    "completionDate": "2024-06-22",
+    "durationHours": 8,
+    "issuer": "Udemy",
+    "credentialType": "Certificate of completion",
+    "pdf": "assets/certificates/mba-course.pdf",
+    "pdfBytes": 236775,
+    "variants": [
+      {
+        "path": "assets/certificates/mba-course-640.webp",
+        "width": 640,
+        "height": 476,
+        "bytes": 20886
+      },
+      {
+        "path": "assets/certificates/mba-course-1280.webp",
+        "width": 1280,
+        "height": 952,
+        "bytes": 40678
+      }
+    ]
+  },
+  "motherboard-repair": {
+    "title": "Laptop motherboard repair Technician course",
+    "instructor": "Ingelbert Philomondhas",
+    "completionDate": "2026-12-08",
+    "durationHours": 9,
+    "issuer": "Udemy",
+    "credentialType": "Certificate of completion",
+    "pdf": "assets/certificates/motherboard-repair.pdf",
+    "pdfBytes": 16158,
+    "variants": [
+      {
+        "path": "assets/certificates/motherboard-repair-640.webp",
+        "width": 640,
+        "height": 476,
+        "bytes": 16580
+      },
+      {
+        "path": "assets/certificates/motherboard-repair-1280.webp",
+        "width": 1280,
+        "height": 952,
+        "bytes": 35318
+      }
+    ]
+  },
+  "security-training": {
+    "title": "Nasjonal grunnutdanning for vektere",
+    "issuer": "PSS Securitas",
+    "credentialType": "Historical training certificate",
+    "theoryHours": 112,
+    "practicalHours": 45,
+    "expiryDate": "2026-09-20",
+    "publicCopyNote": "Personal identifiers removed",
+    "pdf": "assets/certificates/security-training-public.pdf",
+    "pdfBytes": 270177,
+    "variants": [
+      {
+        "path": "assets/certificates/security-training-preview.webp",
+        "width": 960,
+        "height": 1359,
+        "bytes": 78374
+      }
+    ]
+  }
+}

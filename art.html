@@ -1,60 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Art — Christian Ågedal</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="main.css">
-  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.11/dist/dotlottie-wc.js" type="module"></script>
-</head>
-<body>
-  <main>
-    <header class="site-header">
-      <div class="container header-inner">
-        <div class="site-title">Christian Ågedal</div>
-        <nav class="top-nav" aria-label="Primary navigation">
-          <div class="nav-inner">
-            <a href="index.html">Home</a>
-            <a href="current-projects.html">Current Projects</a>
-            <a href="past-experience.html">Past Experience</a>
-            <a href="art.html">Art</a>
-            <a href="contact.html">Contact</a>
-            <a href="about.html">About me</a>
-          </div>
-        </nav>
-      </div>
-    </header>
-
-    <section class="hero page-hero">
-      <div class="hero-inner">
-        <div class="hero-text"><h1>Sketches</h1></div>
-      </div>
-    </section>
-
-    <section class="container">
-      <div class="art-grid">
-        <!-- 10 placeholders -->
-        <div class="art-card"><img src="assets/images/art/art_01.JPG" alt="art"><div class="art-caption">Sketch 1 — No ref. Used HB & blender.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_02.jpg" alt="art"><div class="art-caption">Sketch 2 — W. ref. Practice on shadows.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_03.jpg" alt="art"><div class="art-caption">Sketch 3 — W. ref. Practice, sideprofile.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_04.jpg" alt="art"><div class="art-caption">Sketch 4 — W. ref. Practice, face & shadows.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_05.jpg" alt="art"><div class="art-caption">Sketch 5 — W. ref. Practice, shadows.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_06.jpg" alt="art"><div class="art-caption">Sketch 6 — No ref. Imaginative illustration.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_07.jpg" alt="art"><div class="art-caption">Sketch 7 — W. ref. Practice cross hatching & shadows.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_09.jpg" alt="art"><div class="art-caption">Sketch 8 — No ref. Practice face & shadow.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_10.jpg" alt="art"><div class="art-caption">Sketch 9 — W. ref. Practice animals.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_11.jpg" alt="art"><div class="art-caption">Sketch 10 — W. ref. Practice animals.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_12.jpg" alt="art"><div class="art-caption">Sketch 11 — No ref. Practice charcoal.</div></div>
-        <div class="art-card"><img src="assets/images/art/art_13.JPG" alt="art"><div class="art-caption">Sketch 12 — No ref. Free drawing</div></div>
-
-
-      </div>
-    </section>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Art &amp; sketches — Christian Ågedal
+  </title>
+  <meta content="Original sketches by Christian Ågedal: portrait studies, animal drawings, charcoal and imaginative illustration." name="description"/>
+  <meta content="#111310" name="theme-color"/>
+  <meta content="Art &amp; sketches — Christian Ågedal" property="og:title"/>
+  <meta content="Original sketches by Christian Ågedal: portrait studies, animal drawings, charcoal and imaginative illustration." property="og:description"/>
+  <meta content="website" property="og:type"/>
+  <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="main.css" rel="stylesheet"/>
+  <script defer="" src="scripts.js">
+  </script>
+  <link href="https://41chris41.github.io/portforlio/art.html" rel="canonical"/>
+  <meta content="https://41chris41.github.io/portforlio/art.html" property="og:url"/>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to content
+  </a>
+  <header class="site-header">
+   <div class="container header-inner">
+    <a class="site-title" href="index.html">
+     <span aria-hidden="true" class="brand-mark">
+      CÅ
+     </span>
+     Christian Ågedal
+    </a>
+    <nav aria-label="Main navigation" class="top-nav">
+     <a href="index.html">
+      Home
+     </a>
+     <a href="cv.html">
+      CV
+     </a>
+     <a href="certifications.html">
+      Courses
+     </a>
+     <a href="past-experience.html">
+      Experience
+     </a>
+     <a href="current-projects.html">
+      Projects
+     </a>
+     <a aria-current="page" href="art.html">
+      Art
+     </a>
+     <a href="about.html">
+      About
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main class="container" id="main">
+   <section class="page-heading">
+    <p class="eyebrow">
+     The sketchbook
+    </p>
+    <h1>
+     Looking a little closer.
+    </h1>
+    <p class="lead">
+     Studies in faces, animals, light, and shadow. Some use a reference; others begin with imagination. Open any sketch to see the full image.
+    </p>
+   </section>
+   <div class="art-grid" data-gallery="">
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 01 — Drawn from imagination with an HB pencil and blending tool." data-lightbox="" href="assets/images/art/art_01.JPG">
+      <img alt="Drawing without reference, using an HB pencil and blending tool" decoding="async" fetchpriority="high" height="1855" loading="eager" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_01-480.webp" srcset="assets/images/optimized/art/art_01-480.webp 480w, assets/images/optimized/art/art_01-960.webp 960w" width="1242"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 01
+      <span>
+       Drawn from imagination with an HB pencil and blending tool.
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 02 — Reference study · Light and shadow" data-lightbox="" href="assets/images/art/art_02.jpg">
+      <img alt="Drawing from reference exploring shadows" decoding="async" height="3780" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_02-480.webp" srcset="assets/images/optimized/art/art_02-480.webp 480w, assets/images/optimized/art/art_02-960.webp 960w" width="2848"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 02
+      <span>
+       Reference study · Light and shadow
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 03 — Reference study · Profile" data-lightbox="" href="assets/images/art/art_03.jpg">
+      <img alt="Pencil portrait in profile with detailed shading" decoding="async" height="2705" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_03-480.webp" srcset="assets/images/optimized/art/art_03-480.webp 480w, assets/images/optimized/art/art_03-960.webp 960w" width="2018"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 03
+      <span>
+       Reference study · Profile
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 04 — Reference study · Face and shadow" data-lightbox="" href="assets/images/art/art_04.jpg">
+      <img alt="Face study from reference, exploring shading" decoding="async" height="3780" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_04-480.webp" srcset="assets/images/optimized/art/art_04-480.webp 480w, assets/images/optimized/art/art_04-960.webp 960w" width="2702"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 04
+      <span>
+       Reference study · Face and shadow
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 05 — Reference study · Shadows" data-lightbox="" href="assets/images/art/art_05.jpg">
+      <img alt="Drawing from reference with a focus on shadow" decoding="async" height="3860" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_05-480.webp" srcset="assets/images/optimized/art/art_05-480.webp 480w, assets/images/optimized/art/art_05-960.webp 960w" width="2770"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 05
+      <span>
+       Reference study · Shadows
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 06 — From imagination · Illustration" data-lightbox="" href="assets/images/art/art_06.jpg">
+      <img alt="Imaginative illustration drawn without reference" decoding="async" height="4032" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_06-480.webp" srcset="assets/images/optimized/art/art_06-480.webp 480w, assets/images/optimized/art/art_06-960.webp 960w" width="3024"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 06
+      <span>
+       From imagination · Illustration
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 07 — Reference study · Cross-hatching" data-lightbox="" href="assets/images/art/art_07.jpg">
+      <img alt="Drawing exploring cross-hatching and shadows" decoding="async" height="4032" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_07-480.webp" srcset="assets/images/optimized/art/art_07-480.webp 480w, assets/images/optimized/art/art_07-960.webp 960w" width="3024"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 07
+      <span>
+       Reference study · Cross-hatching
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 08 — From imagination · Face and shadow" data-lightbox="" href="assets/images/art/art_09.jpg">
+      <img alt="Face and shadow study drawn without reference" decoding="async" height="4032" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_09-480.webp" srcset="assets/images/optimized/art/art_09-480.webp 480w, assets/images/optimized/art/art_09-960.webp 960w" width="3024"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 08
+      <span>
+       From imagination · Face and shadow
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 09 — Reference study · Animals" data-lightbox="" href="assets/images/art/art_10.jpg">
+      <img alt="Animal study drawn from reference" decoding="async" height="4032" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_10-480.webp" srcset="assets/images/optimized/art/art_10-480.webp 480w, assets/images/optimized/art/art_10-960.webp 960w" width="3024"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 09
+      <span>
+       Reference study · Animals
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 10 — Reference study · Animals" data-lightbox="" href="assets/images/art/art_11.jpg">
+      <img alt="Second animal study drawn from reference" decoding="async" height="4032" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_11-480.webp" srcset="assets/images/optimized/art/art_11-480.webp 480w, assets/images/optimized/art/art_11-960.webp 960w" width="3024"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 10
+      <span>
+       Reference study · Animals
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 11 — From imagination · Charcoal" data-lightbox="" href="assets/images/art/art_12.jpg">
+      <img alt="Charcoal study drawn without reference" decoding="async" height="4032" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_12-480.webp" srcset="assets/images/optimized/art/art_12-480.webp 480w, assets/images/optimized/art/art_12-960.webp 960w" width="3024"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 11
+      <span>
+       From imagination · Charcoal
+      </span>
+     </figcaption>
+    </figure>
+    <figure class="art-card">
+     <a class="image-link" data-caption="Sketch 12 — From imagination · Free drawing" data-lightbox="" href="assets/images/art/art_13.JPG">
+      <img alt="Free drawing made without reference" decoding="async" height="3568" loading="lazy" sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 360px" src="assets/images/optimized/art/art_13-480.webp" srcset="assets/images/optimized/art/art_13-480.webp 480w, assets/images/optimized/art/art_13-960.webp 960w" width="2867"/>
+     </a>
+     <figcaption class="art-caption">
+      Sketch 12
+      <span>
+       From imagination · Free drawing
+      </span>
+     </figcaption>
+    </figure>
+   </div>
   </main>
-  <footer class="site-footer"><div class="container">© 2026 Christian Ågedal</div></footer>
-  <script src="scripts.js" defer></script>
-</body>
+  <footer class="site-footer">
+   <div class="container footer-inner">
+    <span>
+     © 2026 Christian Ågedal
+    </span>
+    <a href="mailto:chrisportfo@proton.me">
+     chrisportfo@proton.me
+    </a>
+    <a href="cv.html">
+     View my CV
+     <span aria-hidden="true">
+      ↗
+     </span>
+    </a>
+   </div>
+  </footer>
+ </body>
 </html>

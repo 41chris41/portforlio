@@ -1,61 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Christian Ågedal — Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="main.css">
-  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.11/dist/dotlottie-wc.js" type="module"></script>
-</head>
-<body>
-
-  <main>
-    <!-- Header (site title and primary nav) -->
-    <header class="site-header">
-      <div class="container header-inner">
-        <div class="site-title">Christian Ågedal</div>
-        <nav class="top-nav" aria-label="Primary navigation">
-          <div class="nav-inner">
-            <a href="index.html">Home</a>
-            <a href="current-projects.html">Current Projects</a>
-            <a href="past-experience.html">Past Experience</a>
-            <a href="art.html">Art</a>
-            <a href="contact.html">Social & Contact</a>
-            <a href="about.html">About me</a>
-          </div>
-        </nav>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Portfolio — Christian Ågedal
+  </title>
+  <meta content="Christian Ågedal’s portfolio: technical work, hands-on projects, work experience and original sketches." name="description"/>
+  <meta content="#111310" name="theme-color"/>
+  <meta content="Portfolio — Christian Ågedal" property="og:title"/>
+  <meta content="Christian Ågedal’s portfolio: technical work, hands-on projects, work experience and original sketches." property="og:description"/>
+  <meta content="website" property="og:type"/>
+  <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="main.css" rel="stylesheet"/>
+  <script defer="" src="scripts.js">
+  </script>
+  <link href="https://41chris41.github.io/portforlio/" rel="canonical"/>
+  <meta content="https://41chris41.github.io/portforlio/" property="og:url"/>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to content
+  </a>
+  <header class="site-header">
+   <div class="container header-inner">
+    <a class="site-title" href="index.html">
+     <span aria-hidden="true" class="brand-mark">
+      CÅ
+     </span>
+     Christian Ågedal
+    </a>
+    <nav aria-label="Main navigation" class="top-nav">
+     <a aria-current="page" href="index.html">
+      Home
+     </a>
+     <a href="cv.html">
+      CV
+     </a>
+     <a href="certifications.html">
+      Courses
+     </a>
+     <a href="past-experience.html">
+      Experience
+     </a>
+     <a href="current-projects.html">
+      Projects
+     </a>
+     <a href="art.html">
+      Art
+     </a>
+     <a href="about.html">
+      About
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main class="container" id="main">
+   <section aria-labelledby="home-title" class="home-hero">
+    <div>
+     <p class="eyebrow">
+      Technical curiosity. Creative perspective.
+     </p>
+     <h1 id="home-title">
+      Practical thinking.
+      <br/>
+      <span>
+       Creative work.
+      </span>
+     </h1>
+     <p class="lead">
+      I’m Christian, an electrical engineering student with hands-on experience in mechanics and IT. This is a collection of what I’ve built, learned, and created.
+     </p>
+     <div class="button-row">
+      <a class="button" href="current-projects.html">
+       Explore my projects
+       <span aria-hidden="true">
+        ↗
+       </span>
+      </a>
+      <a class="button button-secondary" href="cv.html">
+       View my CV
+      </a>
+     </div>
+     <p class="hero-note">
+      IT &amp; systems · Practical problem-solving · Art
+     </p>
+    </div>
+    <figure class="hero-art">
+     <a aria-label="Explore my sketches" href="art.html">
+      <img alt="Pencil portrait in profile, with studies of light and shadow" decoding="async" fetchpriority="high" height="2705" loading="eager" sizes="(max-width: 760px) 420px, 450px" src="assets/images/optimized/art/art_03-480.webp" srcset="assets/images/optimized/art/art_03-480.webp 480w, assets/images/optimized/art/art_03-960.webp 960w" width="2018"/>
+     </a>
+     <figcaption>
+      <span>
+       From the sketchbook
+      </span>
+      <span>
+       Study 03 / 12
+      </span>
+     </figcaption>
+    </figure>
+   </section>
+   <div aria-label="Portfolio areas" class="disciplines">
+    <span>
+     01 / Technology
+    </span>
+    <span>
+     02 / Hands-on work
+    </span>
+    <span>
+     03 / Creative practice
+    </span>
+   </div>
+   <section aria-labelledby="selected-work" class="section">
+    <div class="section-heading">
+     <div>
+      <span class="section-number">
+       A closer look
+      </span>
+      <h2 id="selected-work">
+       Selected work.
+      </h2>
+     </div>
+     <a class="text-link" href="current-projects.html">
+      All projects
+      <span aria-hidden="true">
+       ↗
+      </span>
+     </a>
+    </div>
+    <div class="work-grid">
+     <article class="work-card">
+      <a aria-label="Read about the garden fence project" class="work-image" href="current-projects.html#garden-fence">
+       <img alt="Garden fence built along the property boundary" decoding="async" height="3024" loading="lazy" sizes="(max-width: 760px) 100vw, 560px" src="assets/images/optimized/current-projects/fence7-480.webp" srcset="assets/images/optimized/current-projects/fence7-480.webp 480w, assets/images/optimized/current-projects/fence7-960.webp 960w" width="4032"/>
+      </a>
+      <div class="card-meta">
+       <span>
+        Practical project
+       </span>
+       <span>
+        Construction
+       </span>
       </div>
-    </header>
-
-    <!-- Hero (background animation placeholder) -->
-    <section class="hero home-hero">
-      <div id="home-animation" aria-hidden="true"><dotlottie-wc class="home-lottie" src="https://lottie.host/33f3688a-b0c4-4e4e-a488-b472970b27d5/fwxjopbCBg.lottie" autoplay loop></dotlottie-wc></div>
-      <div class="hero-inner">
-        <div class="hero-text">
-        </div>
+      <h3>
+       <a href="current-projects.html#garden-fence">
+        From groundwork to garden fence
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </h3>
+      <p>
+       Planning, concrete work, and construction, documented from the foundations upward.
+      </p>
+     </article>
+     <article class="work-card">
+      <a aria-label="Browse the sketchbook" class="work-image" href="art.html">
+       <img alt="Sketch exploring cross-hatching and shadows" decoding="async" height="4032" loading="lazy" sizes="(max-width: 760px) 100vw, 560px" src="assets/images/optimized/art/art_07-480.webp" srcset="assets/images/optimized/art/art_07-480.webp 480w, assets/images/optimized/art/art_07-960.webp 960w" width="3024"/>
+      </a>
+      <div class="card-meta">
+       <span>
+        Creative practice
+       </span>
+       <span>
+        Drawing
+       </span>
       </div>
-    </section>
-
-    <!-- New text boxes -->
-
-    <section class="block">
-      <div class="card textbox">
-        <h3>Hei!</h3>
-        <p class="lead">Jeg heter Christian. Her viser jeg min portefølje med <a href="past-experience.html" 
-          class="inline-link">tidligere prosjekter</a> og erfaringer 
-          som demonstrerer praktiske ferdigheter, teknisk kompetanse og gjennomføringskraft. For best opplevelse anbefales PC.</p>
-      </div>
-    </section> 
-
+      <h3>
+       <a href="art.html">
+        An ongoing sketchbook
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </h3>
+      <p>
+       Studies in observation, light, and form, alongside drawings made from imagination.
+      </p>
+     </article>
+    </div>
+   </section>
+   <section aria-labelledby="about-preview" class="about-strip">
+    <div>
+     <p class="eyebrow">
+      A little about me
+     </p>
+     <h2 id="about-preview">
+      Learning by
+      <br/>
+      working things out.
+     </h2>
+    </div>
+    <div>
+     <p>
+      My experience spans mechanical repair, IT services, entrepreneurship, and practical construction. I’m interested in how the parts of a system fit together, and in developing skills through hands-on work.
+     </p>
+     <a class="text-link" href="past-experience.html">
+      Explore my experience
+      <span aria-hidden="true">
+       ↗
+      </span>
+     </a>
+    </div>
+   </section>
+   <section aria-labelledby="contact-preview" class="cta">
+    <div>
+     <p class="eyebrow">
+      Let’s connect
+     </p>
+     <h2 id="contact-preview">
+      Have a project or opportunity in mind?
+     </h2>
+    </div>
+    <a class="button button-secondary" href="contact.html">
+     Get in touch
+     <span aria-hidden="true">
+      ↗
+     </span>
+    </a>
+   </section>
   </main>
-
   <footer class="site-footer">
-    <div class="container">© 2026 Christian Ågedal — <a href="mailto:chrisportfo@proton.me">chrisportfo@proton.me</a></div>  
+   <div class="container footer-inner">
+    <span>
+     © 2026 Christian Ågedal
+    </span>
+    <a href="mailto:chrisportfo@proton.me">
+     chrisportfo@proton.me
+    </a>
+    <a href="cv.html">
+     View my CV
+     <span aria-hidden="true">
+      ↗
+     </span>
+    </a>
+   </div>
   </footer>
-
-  <script src="scripts.js" defer></script>
-</body>
+ </body>
 </html>
