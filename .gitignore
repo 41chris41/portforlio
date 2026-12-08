@@ -1,3 +1,14 @@
 node_modules/
 __pycache__/
 *.pyc
+
+# Local credentials and private keys do not belong in the public website.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519

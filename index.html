@@ -2,6 +2,8 @@
 <html lang="en">
  <head>
   <meta charset="utf-8"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'"/>
+  <meta name="referrer" content="strict-origin-when-cross-origin"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <title>
    Portfolio — Christian Ågedal
@@ -14,6 +16,8 @@
   <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
   <link href="main.css" rel="stylesheet"/>
   <script defer="" src="scripts.js">
+  </script>
+  <script defer="" src="hero-animation.js">
   </script>
   <link href="https://41chris41.github.io/portforlio/" rel="canonical"/>
   <meta content="https://41chris41.github.io/portforlio/" property="og:url"/>
@@ -89,17 +93,15 @@
       IT &amp; systems · Practical problem-solving · Art
      </p>
     </div>
-    <figure class="hero-art">
-     <a aria-label="Explore my sketches" href="art.html">
-      <img alt="Pencil portrait in profile, with studies of light and shadow" decoding="async" fetchpriority="high" height="2705" loading="eager" sizes="(max-width: 760px) 420px, 450px" src="assets/images/optimized/art/art_03-480.webp" srcset="assets/images/optimized/art/art_03-480.webp 480w, assets/images/optimized/art/art_03-960.webp 960w" width="2018"/>
-     </a>
-     <figcaption>
-      <span>
-       From the sketchbook
-      </span>
-      <span>
-       Study 03 / 12
-      </span>
+    <figure class="hero-motion" aria-labelledby="motion-caption">
+     <div class="motion-stage" aria-hidden="true">
+      <img class="motion-fallback" src="assets/kinetic-form.svg" alt="" width="640" height="640"/>
+      <canvas id="hero-canvas" width="640" height="640" hidden></canvas>
+      <span class="motion-label">Always exploring</span>
+     </div>
+     <figcaption id="motion-caption">
+      <div><span class="motion-title">Ideas in motion.</span><span class="motion-subtitle">Technology meets creativity.</span></div>
+      <button class="motion-toggle" type="button" aria-controls="hero-canvas" aria-label="Pause animation" hidden>Pause</button>
      </figcaption>
     </figure>
    </section>

@@ -84,7 +84,8 @@ function observe(page) {
 
 async function loadImages(page, label) {
   // Scrolling each image into view also exercises native lazy loading.
-  const images = page.locator('main img');
+  // The animation's static fallback is intentionally hidden after enhancement.
+  const images = page.locator('main img:not([hidden])');
   for (let i = 0; i < await images.count(); i += 1) {
     const image = images.nth(i);
     await image.scrollIntoViewIfNeeded();
@@ -189,10 +190,42 @@ async function inspectLightbox(page) {
   console.log('Checked keyboard gallery interaction');
 }
 
+async function inspectAnimation(page) {
+  await page.setViewportSize(viewports[0]);
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto(`${origin}${prefix}index.html`, { waitUntil: 'networkidle' });
+  const canvas = page.locator('#hero-canvas');
+  const toggle = page.locator('.motion-toggle');
+  const snapshot = () => canvas.evaluate((element) => element.toDataURL());
+  check(await canvas.isVisible(), 'Animation: canvas did not replace the fallback');
+  const first = await snapshot();
+  await page.waitForTimeout(180);
+  check(await snapshot() !== first, 'Animation: frame did not advance');
+  await toggle.click();
+  check(await toggle.getAttribute('aria-label') === 'Play animation', 'Animation: pause control did not update');
+  const paused = await snapshot();
+  await page.waitForTimeout(180);
+  check(await snapshot() === paused, 'Animation: frame advanced while paused');
+  await toggle.click();
+  await page.waitForTimeout(180);
+  check(await snapshot() !== paused, 'Animation: play control did not resume');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const reduced = await snapshot();
+  await page.waitForTimeout(180);
+  check(await snapshot() === reduced, 'Animation: reduced-motion preference was ignored');
+  await page.reload({ waitUntil: 'networkidle' });
+  check(await toggle.getAttribute('aria-label') === 'Play animation', 'Animation: reduced-motion default is not paused');
+  await page.setViewportSize(viewports[1]);
+  console.log('Checked animation, pause/resume and reduced-motion behavior');
+}
+
 async function inspectNoJavaScript(browser) {
   const context = await browser.newContext({ javaScriptEnabled: false, viewport: viewports[1] });
   const page = await context.newPage();
   observe(page);
+  await page.goto(`${origin}${prefix}index.html`, { waitUntil: 'networkidle' });
+  check(await page.locator('.motion-fallback').isVisible(), 'No JavaScript: animation fallback is hidden');
+  check(await page.locator('.motion-toggle').isHidden(), 'No JavaScript: nonfunctional animation control is visible');
   for (const file of pages) {
     await page.goto(`${origin}${prefix}${file}`, { waitUntil: 'networkidle' });
     check(await page.locator('main').isVisible() && await page.locator('h1').isVisible(),
@@ -297,7 +330,7 @@ async function main() {
       }
     }
     await page.setViewportSize(viewports[1]);
-    for (const inspection of [inspectLightbox, inspectCertificates, inspectPrint]) {
+    for (const inspection of [inspectAnimation, inspectLightbox, inspectCertificates, inspectPrint]) {
       try { await inspection(page, screenshots); }
       catch (error) { check(false, `${inspection.name}: ${error.message}`); }
     }

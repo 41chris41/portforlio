@@ -4,7 +4,7 @@ A static English portfolio for GitHub Pages. HTML, CSS and JavaScript are served
 
 ## Pages
 
-- `index.html`: introduction, selected projects and sketchbook preview.
+- `index.html`: introduction, a local wireframe animation, selected projects and sketchbook preview.
 - `cv.html`: employment, education, skills, languages and a print/save-as-PDF button.
 - `certifications.html`: course descriptions, listed video durations, completion dates and certificate links.
 - `past-experience.html`: detailed employment, education and practical experience.
@@ -12,6 +12,7 @@ A static English portfolio for GitHub Pages. HTML, CSS and JavaScript are served
 - `art.html`: all twelve original sketches, with captions and keyboard gallery controls.
 - `about.html` and `contact.html`: background and public contact information.
 - `main.css` / `scripts.js`: responsive styles and progressive enhancements.
+- `hero-animation.js` / `assets/kinetic-form.svg`: lightweight homepage animation and static fallback. Motion pauses offscreen, respects reduced-motion preferences and has a Pause/Play control.
 
 ## Local preview
 
@@ -63,6 +64,14 @@ node tools/check-site.cjs
 If needed, install Playwright locally for testing with `npm install --no-save --package-lock=false playwright`. The check script uses the installed Windows Edge browser, or `BROWSER_PATH` when specified. On other systems, install Playwright Chromium with `npx playwright install chromium`.
 
 The script serves a temporary local preview under `/portforlio/`, checks all pages at 1440px, 390px and 320px, checks local links/images and console errors, exercises keyboard gallery controls/focus restoration, verifies no-JavaScript navigation, and checks CV print behaviour. `SCREENSHOT_DIR` optionally saves screenshots and a print preview outside the site.
+
+## Basic security
+
+Each HTML page has a Content Security Policy allowing local scripts, styles and images, while blocking embedded objects, form submissions and unexpected resource origins. If you intentionally add external fonts, media or services later, update that policy narrowly. GitHub Pages manages HTTPS; the policy is in HTML because this repository does not configure the hosting response headers.
+
+Local environment files and private keys are excluded by `.gitignore`. Keep credentials and private source documents outside the public repository. GitHub secret scanning and push protection are enabled, and `main` is protected against force-pushes and deletion while ordinary publishing remains available.
+
+Gallery previews omit camera metadata. The current original fence photo also has its location metadata removed without changing its pixels. Older Git commits retain the previous original; this update does not rewrite repository history.
 
 ## Publishing
 

@@ -53,10 +53,17 @@ li + li { margin-top: .45rem; }
 .home-hero h1 span { color: var(--accent); }
 .home-hero .lead { margin-top: 26px; max-width: 520px; }
 .hero-note { margin-top: 28px; color: var(--muted); font-size: .8rem; }
-.hero-art { position: relative; padding: 18px 18px 0; background: #dedbd1; color: #24271f; transform: rotate(2deg); }
-.hero-art a { display: block; }
-.hero-art img { width: 100%; height: 400px; object-fit: contain; background: #d9d6cd; }
-.hero-art figcaption { display: flex; justify-content: space-between; padding: 16px 0; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; }
+/* Local kinetic illustration; the static SVG remains usable without scripts. */
+.hero-motion { min-width: 0; width: 100%; max-width: 500px; margin-inline: auto; }
+.motion-stage { position: relative; aspect-ratio: 1; overflow: hidden; border: 1px solid var(--line); border-radius: 50% 50% 4px 4px; background: radial-gradient(ellipse at 50% 46%, #c5e6a40d, transparent 70%), radial-gradient(circle, #c5e6a41a .7px, transparent 1px); background-size: auto, 24px 24px; }
+.motion-stage canvas, .motion-fallback { position: absolute; inset: 0; width: 100%; height: 100%; }
+.motion-label { position: absolute; bottom: 20px; left: 22px; color: var(--muted); font-size: .65rem; font-weight: 500; text-transform: uppercase; letter-spacing: .16em; }
+.motion-label::before { display: inline-block; content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); margin-right: 9px; vertical-align: middle; }
+.hero-motion figcaption { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 20px; }
+.motion-title { display: block; font-size: 1rem; }
+.motion-subtitle { display: block; color: var(--muted); font-size: .78rem; margin-top: 3px; }
+.motion-toggle { min-width: 64px; min-height: 44px; padding: 8px 14px; background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 3px; font-size: .78rem; }
+.motion-toggle:hover { color: var(--accent); border-color: var(--accent); }
 .disciplines { display: flex; justify-content: space-between; gap: 20px; padding: 22px 0; border-block: 1px solid var(--line); color: var(--muted); font-size: .79rem; letter-spacing: .12em; text-transform: uppercase; }
 .section { padding-block: 72px; }
 .section-heading { display: flex; justify-content: space-between; gap: 24px; align-items: end; margin-bottom: 30px; }
@@ -164,15 +171,13 @@ li + li { margin-top: .45rem; }
   .header-inner { flex-direction: column; align-items: start; padding-block: 20px 10px; gap: 12px; }
   .top-nav a:first-child { padding-left: 0; }
   .home-hero { gap: 36px; }
-  .hero-art img { height: 350px; }
   .art-card img { height: 280px; }
 }
 @media (max-width: 760px) {
   .container { width: calc(100% - 40px); }
   .home-hero { grid-template-columns: 1fr; padding-block: 48px; gap: 42px; }
   .home-hero h1 { font-size: clamp(3rem, 10vw, 4.5rem); }
-  .hero-art { max-width: 460px; width: calc(100% - 12px); margin-inline: auto; }
-  .hero-art img { height: 350px; }
+  .hero-motion { max-width: 460px; }
   .disciplines { flex-wrap: wrap; justify-content: start; gap: 14px 28px; font-size: .7rem; }
   .work-grid, .project-layout, .prose-layout, .contact-layout, .cv-layout, .course-card { grid-template-columns: 1fr; gap: 32px; }
   .section { padding-block: 48px; }
@@ -192,7 +197,6 @@ li + li { margin-top: .45rem; }
   .top-nav a { padding: 10px; font-size: .81rem; }
   .art-grid { grid-template-columns: 1fr; }
   .art-card img { height: 390px; }
-  .hero-art img { height: 300px; }
   .button { padding-inline: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -204,6 +208,8 @@ li + li { margin-top: .45rem; }
   body { background: white; color: #111; font-size: 10pt; line-height: 1.4; }
   .site-header, .site-footer, .skip-link, .page-cv .page-heading, .lightbox, [data-print] { display: none !important; }
   .container { width: 100%; max-width: none; }
+  .motion-toggle, .motion-stage canvas { display: none !important; }
+  .motion-fallback { display: block !important; }
   .cv-document { padding: 0; border: 0; }
   .cv-header { padding-bottom: 14px; }
   .cv-header h2 { font-size: 24pt; }
