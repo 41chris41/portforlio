@@ -8,7 +8,7 @@ A static English portfolio for GitHub Pages. HTML, CSS and JavaScript are served
 - `cv.html`: employment, education, skills, languages and a print/save-as-PDF button.
 - `certifications.html`: course descriptions, listed video durations, completion dates and certificate links.
 - `past-experience.html`: detailed employment, education and practical experience.
-- `current-projects.html`: practical builds, Linux server, repairs and writing.
+- `current-projects.html`: practical builds, Linux server, repairs, writing and a future-projects column for NordPart Webengine and a cyberdeck. Planned work is labelled separately and linked from the homepage.
 - `art.html`: all twelve original sketches, with captions and keyboard gallery controls.
 - `about.html` and `contact.html`: background and public contact information.
 - `main.css` / `scripts.js`: responsive styles and progressive enhancements.
