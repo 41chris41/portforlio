@@ -85,7 +85,7 @@ li + li { margin-top: .45rem; }
 .footer-inner { min-height: 96px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding-block: 24px; }
 .page-heading { padding-block: 70px 48px; max-width: 900px; }
 .page-heading .lead { margin-top: 24px; }
-.page-heading .button { margin-top: 24px; }
+.page-heading .button-row { margin-top: 24px; }
 .page-heading h1 { max-width: 850px; }
 .section-nav { display: flex; gap: 12px 28px; flex-wrap: wrap; padding-block: 18px; border-block: 1px solid var(--line); margin-bottom: 48px; font-size: .9rem; }
 .section-nav a { padding-block: 6px; }

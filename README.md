@@ -5,7 +5,7 @@ A static English portfolio for GitHub Pages. HTML, CSS and JavaScript are served
 ## Pages
 
 - `index.html`: introduction, a local wireframe animation, selected projects and sketchbook preview.
-- `cv.html`: employment, education, skills, languages and a print/save-as-PDF button.
+- `cv.html`: employment, education, skills, languages, a downloadable PDF and a print button.
 - `certifications.html`: course descriptions, listed video durations, completion dates and certificate links.
 - `past-experience.html`: detailed employment, education and practical experience.
 - `current-projects.html`: practical builds, Linux server, repairs, writing and a future-projects column for NordPart Webengine and a cyberdeck. Planned work is labelled separately and linked from the homepage.
@@ -30,7 +30,7 @@ Edit the HTML page directly. Navigation is deliberately present in every page, s
 
 Employment and education were updated from the supplied CV on 8 December 2026. Earlier business and practical-project descriptions remain from the original site. Keep the public contact email consistent. Exact role end dates and study status should be updated as they change.
 
-The original CV is not stored in this public repository; its address, phone number and private email were not copied. The printable CV uses the portfolio contact address.
+The original CV is not stored in this public repository; its address, phone number and private email were not copied. The printable CV uses the portfolio contact address. After editing the public CV or its print styles, run `node tools/check-site.cjs --export-cv` to regenerate `assets/Christian-Agedal-CV.pdf` and review the PDF before publishing.
 
 ### Courses and certificates
 

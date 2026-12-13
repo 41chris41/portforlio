@@ -3,6 +3,7 @@
  * the website itself has no npm dependencies.
  *
  * node tools/check-site.cjs
+ * Add --export-cv to refresh the public PDF from cv.html.
  * BROWSER_PATH can select a Chromium/Edge binary.
  * SCREENSHOT_DIR optionally saves desktop and mobile page screenshots.
  */
@@ -302,8 +303,18 @@ async function inspectPrint(page, screenshots) {
   check(await page.locator('.cv-document').isVisible(), 'CV print: CV content is hidden');
   check(await page.locator('.cv-document').innerText().then((text) => text.includes('Christian Ågedal') && text.includes('Work experience')),
     'CV print: key CV text is missing');
-  if (screenshots) {
-    await page.pdf({ path: path.join(screenshots, 'cv-print.pdf'), format: 'A4', printBackground: true, preferCSSPageSize: true });
+  const exportCv = process.argv.includes('--export-cv');
+  if (screenshots || exportCv) {
+    // Keep portfolio links usable after the PDF leaves the local preview server.
+    await page.evaluate(() => {
+      const canonical = document.querySelector('link[rel="canonical"]').href;
+      for (const link of document.querySelectorAll('.cv-document a[href]')) {
+        link.href = new URL(link.getAttribute('href'), canonical).href;
+      }
+    });
+    const pdf = await page.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true, tagged: true });
+    if (screenshots) fs.writeFileSync(path.join(screenshots, 'cv-print.pdf'), pdf);
+    if (exportCv) fs.writeFileSync(path.join(root, 'assets', 'Christian-Agedal-CV.pdf'), pdf);
   }
   await page.emulateMedia({ media: 'screen' });
   console.log('Checked CV print behavior');
